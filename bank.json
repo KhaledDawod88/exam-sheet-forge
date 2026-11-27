@@ -1,0 +1,99 @@
+{
+  "questions": [
+    {
+      "id": "A1", "section": "A", "difficulty": "recall", "marks": 1, "topic": "study design",
+      "stem": "A researcher records the exam scores of every student in one tutorial group and reports the mean. Which term describes the mean of that group?",
+      "options": ["A parameter", "A statistic", "A population", "A census"],
+      "answer": "B",
+      "solution": "The group is a sample of the course, so its mean is a statistic. A parameter describes the whole population and is usually unknown."
+    },
+    {
+      "id": "A2", "section": "A", "difficulty": "recall", "marks": 1, "topic": "describing data",
+      "stem": "Which pair of summaries is appropriate for a strongly right-skewed distribution with outliers?",
+      "options": ["Mean and standard deviation", "Median and interquartile range", "Mode and range", "Mean and range"],
+      "answer": "B",
+      "solution": "The median and IQR resist outliers; the mean and standard deviation are pulled toward the tail."
+    },
+    {
+      "id": "A3", "section": "A", "difficulty": "recall", "marks": 1, "topic": "probability",
+      "stem": "Events A and B are independent with P(A) = 0.4 and P(B) = 0.3. What is P(A and B)?",
+      "options": ["0.70", "0.58", "0.12", "0.10"],
+      "answer": "C",
+      "solution": "For independent events P(A and B) = P(A)·P(B) = 0.4 × 0.3 = 0.12."
+    },
+    {
+      "id": "A4", "section": "A", "difficulty": "recall", "marks": 1, "topic": "sampling distributions",
+      "stem": "A sample of size n = 49 is drawn from a population with σ = 14. What is the standard error of the sample mean?",
+      "options": ["0.29", "2.00", "14.0", "0.29%"],
+      "answer": "B",
+      "solution": "SE = σ/√n = 14/7 = 2.00."
+    },
+    {
+      "id": "A5", "section": "A", "difficulty": "recall", "marks": 1, "topic": "hypothesis tests",
+      "stem": "A test gives p = 0.03 with α = 0.05. Which conclusion is correct?",
+      "options": [
+        "There is a 3% chance the null hypothesis is true",
+        "Reject the null hypothesis at the 5% level",
+        "The effect is large in practice",
+        "The sample was biased"
+      ],
+      "answer": "B",
+      "solution": "p ≤ α, so the null is rejected. The p-value is not the probability that the null is true, and it says nothing about practical size."
+    },
+    {
+      "id": "A6", "section": "A", "difficulty": "recall", "marks": 1, "topic": "confidence intervals",
+      "stem": "A 95% confidence interval for a mean is (18.4, 24.6). What is the margin of error?",
+      "options": ["3.1", "6.2", "1.96", "24.6"],
+      "answer": "A",
+      "solution": "The margin of error is half the width: (24.6 − 18.4)/2 = 3.1."
+    },
+    {
+      "id": "B1", "section": "B", "difficulty": "apply", "marks": 4, "topic": "describing data",
+      "stem": "The waiting times, in minutes, of eight patients are 6, 9, 9, 12, 14, 15, 17, 48. (a) Compute the median and the interquartile range. (b) Show that 48 is a flagged outlier by the 1.5 × IQR rule.",
+      "answer": "Median 13, IQR 6, upper fence 25.5, so 48 is an outlier.",
+      "solution": "Sorted values: 6, 9, 9, 12, 14, 15, 17, 48. The median is (12 + 14)/2 = 13. Q₁ = 9, Q₃ = 15, so IQR = 6. Upper fence = 15 + 1.5(6) = 24, and 48 > 24, so it is flagged. (Lower fence = 9 − 9 = 0, no low outliers.)"
+    },
+    {
+      "id": "B2", "section": "B", "difficulty": "apply", "marks": 4, "topic": "probability",
+      "stem": "A screening test has sensitivity 0.90 and specificity 0.95. The condition affects 4% of the population. A person tests positive. Find the probability that they have the condition, and say in one sentence why the answer is smaller than 0.90.",
+      "answer": "P(condition | positive) = 0.036 / (0.036 + 0.048) = 0.4286.",
+      "solution": "True positives: 0.04 × 0.90 = 0.036. False positives: 0.96 × 0.05 = 0.048. P(positive) = 0.084. So P(condition | positive) = 0.036/0.084 = 0.4286. The answer is below the sensitivity because false positives from the large healthy group outnumber true positives."
+    },
+    {
+      "id": "B3", "section": "B", "difficulty": "apply", "marks": 4, "topic": "sampling distributions",
+      "stem": "Fill volumes are normally distributed with mean 500 ml and standard deviation 8 ml. A sample of 16 bottles is taken. Find the probability that the sample mean is below 496 ml.",
+      "answer": "z = −2, P = 0.0228.",
+      "solution": "SE = 8/√16 = 2. z = (496 − 500)/2 = −2. P(Z < −2) = 0.0228, so about 2.3% of samples of 16 average below 496 ml."
+    },
+    {
+      "id": "B4", "section": "B", "difficulty": "apply", "marks": 4, "topic": "confidence intervals",
+      "stem": "In a sample of 400 adults, 148 say they read a printed newspaper weekly. Construct a 95% confidence interval for the population proportion and interpret it in one sentence.",
+      "answer": "p̂ = 0.37, SE = 0.0241, interval (0.323, 0.417).",
+      "solution": "p̂ = 148/400 = 0.37. SE = √(0.37 × 0.63/400) = 0.02414. Margin = 1.96 × 0.02414 = 0.0473. Interval (0.3227, 0.4173). We are 95% confident that between 32.3% and 41.7% of adults read a printed newspaper weekly."
+    },
+    {
+      "id": "B5", "section": "B", "difficulty": "apply", "marks": 4, "topic": "hypothesis tests",
+      "stem": "Explain, in no more than three sentences, the difference between a Type I error and a Type II error, and state which one the significance level α controls.",
+      "answer": "Type I: rejecting a true null. Type II: failing to reject a false null. α controls the Type I rate.",
+      "solution": "A Type I error rejects a null hypothesis that is true; its probability is α, the level chosen before the test. A Type II error fails to reject a null that is false; its probability is β, and power is 1 − β. Lowering α reduces Type I errors but raises β for a fixed sample size."
+    },
+    {
+      "id": "C1", "section": "C", "difficulty": "analyse", "marks": 9, "topic": "confidence intervals",
+      "stem": "A random sample of 25 delivery times has mean 38.6 minutes and standard deviation 7.4 minutes. (a) Construct a 95% confidence interval for the mean delivery time, stating the distribution you use and why. (b) The company claims a mean of 35 minutes. Does the interval support the claim? Explain. (c) How large a sample would give a margin of error of 2 minutes at 95% confidence, using s = 7.4 as an estimate of σ?",
+      "answer": "(a) 38.6 ± 2.064(1.48) = (35.5, 41.7). (b) 35 lies just outside the interval, so the claim is not supported. (c) n = 53.",
+      "solution": "(a) σ is unknown and n = 25 is small, so use t with df = 24 and t* = 2.064. SE = 7.4/5 = 1.48, margin = 3.05, interval (35.55, 41.65). (b) 35 < 35.55, so 35 is outside the 95% interval: at the 5% level the data are not consistent with a mean of 35 minutes. The interval is wide because the sample is small. (c) n = (1.96 × 7.4/2)² = 52.5, so 53 deliveries; always round up."
+    },
+    {
+      "id": "C2", "section": "C", "difficulty": "analyse", "marks": 9, "topic": "hypothesis tests",
+      "stem": "A tutoring centre claims its programme raises mean scores above the school average of 70. Sixteen students who attended the programme average 73.1 with a standard deviation of 6.4. (a) State the hypotheses and carry out the test at α = 0.05, showing the test statistic, the degrees of freedom and the p-value. (b) State your conclusion in context. (c) The centre repeats the study with 100 students and finds the same mean and standard deviation. Without computing, say what happens to the p-value and to your conclusion, and why.",
+      "answer": "t = 1.9375, df = 15, p ≈ 0.036, reject H₀. With n = 100, p falls below 0.01 and the evidence is stronger.",
+      "solution": "(a) H₀: μ = 70, Hₐ: μ > 70. SE = 6.4/4 = 1.6. t = (73.1 − 70)/1.6 = 1.9375 with df = 15. The one-sided p-value is about 0.036, and the critical value is t* = 1.753, so reject H₀. (b) There is evidence at the 5% level that the programme's mean exceeds 70, though the estimated gain is only about 3 points. (c) The standard error falls to 0.64, so t rises to about 4.8 and the p-value falls well below 0.01: the same effect becomes decisive with a larger sample, because the evidence depends on the effect relative to its standard error, not on the effect alone."
+    },
+    {
+      "id": "C3", "section": "C", "difficulty": "analyse", "marks": 9, "topic": "comparing groups",
+      "stem": "Two teaching methods are compared. Of 120 students taught by method A, 78 pass; of 110 taught by method B, 61 pass. (a) Compute the two sample proportions and the pooled proportion. (b) Carry out a two-proportion z test at α = 0.05, showing the standard error, the test statistic and the p-value. (c) Give a 95% confidence interval for the difference in proportions and say whether it agrees with your test.",
+      "answer": "p̂₁ = 0.65, p̂₂ = 0.5545, pooled 0.6043; z = 1.479, p = 0.139; CI (−0.033, 0.224) contains 0, agreeing with the test.",
+      "solution": "(a) p̂₁ = 78/120 = 0.65, p̂₂ = 61/110 = 0.5545, pooled p̂ = 139/230 = 0.6043. (b) SE = √(0.6043 × 0.3957 × (1/120 + 1/110)) = √(0.2391 × 0.01742) = 0.0645. z = (0.65 − 0.5545)/0.0645 = 1.479, two-sided p = 0.139 > 0.05, so fail to reject: the pass rates are not significantly different. (c) Unpooled SE = √(0.65×0.35/120 + 0.5545×0.4455/110) = 0.0649; difference 0.0955 ± 1.96(0.0649) = (−0.032, 0.223). The interval contains 0, which agrees with the test. The interval also shows that method A could be up to 22 percentage points better: with samples this size, 'no significant difference' is not evidence of no difference."
+    }
+  ]
+}
