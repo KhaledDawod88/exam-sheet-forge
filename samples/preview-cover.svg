@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" width="794" height="1123" role="img" aria-label="Introduction to Statistics Midterm examination cover">
+  <rect width="794" height="1123" fill="#ffffff"/>
+  <rect x="0" y="0" width="794" height="10" fill="#7a1f2b"/>
+  <text x="98" y="150" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#7a1f2b">STAT 101 &#183; SAMPLE PAPER</text>
+  <text x="98" y="212" font-family="Georgia, serif" font-size="40" font-weight="600" fill="#14161a">Introduction to Statistics</text>
+  <text x="98" y="252" font-family="Georgia, serif" font-size="22" fill="#4a4f57">Midterm examination</text>
+  <line x1="98" y1="288" x2="696" y2="288" stroke="#7a1f2b" stroke-width="2"/>
+  <text x="98" y="270" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#4a4f57">SECTIONS</text>
+  <text x="98" y="300" font-family="Georgia, serif" font-size="15" fill="#14161a">Section A &#160; Multiple choice</text><text x="696" y="300" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#14161a">6 &#215; 1 mark</text><line x1="98" y1="310" x2="696" y2="310" stroke="#cfd3da"/><text x="98" y="334" font-family="Georgia, serif" font-size="15" fill="#14161a">Section B &#160; Short answer</text><text x="696" y="334" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#14161a">5 &#215; 4 marks</text><line x1="98" y1="344" x2="696" y2="344" stroke="#cfd3da"/><text x="98" y="368" font-family="Georgia, serif" font-size="15" fill="#14161a">Section C &#160; Extended answer</text><text x="696" y="368" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#14161a">3 &#215; 9 marks</text><line x1="98" y1="378" x2="696" y2="378" stroke="#cfd3da"/>
+  <text x="98" y="482" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#14161a">Time allowed 90 minutes &#160;&#183;&#160; Total 60 marks</text>
+  <rect x="98" y="512" width="598" height="150" rx="3" fill="none" stroke="#cfd3da"/>
+  <text x="114" y="538" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#7a1f2b">INSTRUCTIONS TO CANDIDATES</text>
+  <text x="114" y="562" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">Answer all questions. The paper has three sections; the marks for each question are</text><text x="114" y="581" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">shown in the margin.</text><text x="114" y="600" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">Show your working. A correct answer with no working earns partial credit only.</text><text x="114" y="619" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">A formula sheet is provided on the last page of the question paper. Calculators are</text><text x="114" y="638" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">permitted.</text><text x="114" y="657" font-family="Georgia, serif" font-size="10.5" fill="#3b4048">Give probabilities to four decimal places and interval bounds to one decimal place.</text>
+  <line x1="98" y1="985" x2="696" y2="985" stroke="#cfd3da"/>
+  <text x="98" y="1004" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6b7280">Built from OpenStax, Introductory Statistics 2e (CC BY 4.0)</text>
+  <text x="696" y="1004" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6b7280">6 + 20 + 27 = 60</text>
+</svg>
