@@ -1,0 +1,83 @@
+/* ExamSheets: A4 exam paper stylesheet. Rendered by headless Chrome. */
+
+@font-face { font-family: "Source Serif 4"; src: url("../fonts/SourceSerif4.ttf") format("truetype"); font-weight: 200 900; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono.ttf") format("truetype"); font-weight: 100 800; }
+
+:root {
+  --ink: #14161a;
+  --muted: #5c626c;
+  --rule: #cfd3da;
+  --accent: #7a1f2b;
+  --tint: #f5f2ec;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", "DejaVu Sans Mono", monospace;
+}
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+@page :first { margin: 0; }
+html { font-size: 10pt; }
+body { margin: 0; font-family: var(--serif); color: var(--ink); background: #fff; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; }
+li { list-style: none; }
+.lbl { font-family: var(--sans); font-size: 6.9pt; font-weight: 650; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+
+/* cover */
+.cover { width: 210mm; height: 297mm; position: relative; break-after: page; padding: 0; }
+.cover::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 8mm; background: var(--accent); }
+.cover-top { position: absolute; top: 38mm; left: 22mm; right: 22mm; }
+.eyebrow { font-family: var(--sans); font-size: 8pt; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); }
+.cover h1 { font-family: var(--serif); font-size: 36pt; font-weight: 600; line-height: 1.06; letter-spacing: -0.015em; margin: 8mm 0 0; }
+.paper-name { font-family: var(--serif); font-size: 17pt; color: var(--muted); margin-top: 4mm; padding-top: 4mm; border-top: 1.4pt solid var(--accent); }
+.facts { display: flex; gap: 12mm; position: absolute; top: 128mm; left: 22mm; right: 22mm; margin: 0; }
+.facts dt { font-family: var(--sans); font-size: 7pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 1.5mm 0 0; font-size: 12pt; }
+.candidate { position: absolute; top: 152mm; left: 22mm; right: 22mm; display: grid; gap: 9mm; }
+.field { display: flex; align-items: flex-end; gap: 4mm; }
+.field span { font-family: var(--sans); font-size: 8pt; color: var(--muted); white-space: nowrap; }
+.field i { flex: 1; border-bottom: 0.6pt solid var(--rule); height: 5mm; }
+.instructions { position: absolute; top: 186mm; left: 22mm; right: 22mm; background: var(--tint); border-left: 2.4pt solid var(--accent); padding: 5mm 6mm; }
+.instructions ol { margin-top: 3mm; counter-reset: ins; }
+.instructions li { counter-increment: ins; font-size: 8.8pt; line-height: 1.42; padding-left: 5mm; position: relative; margin-bottom: 1.6mm; }
+.instructions li::before { content: counter(ins); position: absolute; left: 0; font-family: var(--sans); font-size: 7pt; font-weight: 650; color: var(--accent); top: 0.4mm; }
+.cover-foot { position: absolute; bottom: 14mm; left: 22mm; right: 22mm; display: flex; justify-content: space-between; border-top: 0.5pt solid var(--rule); padding-top: 3mm; font-family: var(--sans); font-size: 7.2pt; color: var(--muted); }
+
+/* sections */
+.section { break-before: page; }
+.section-head { display: flex; align-items: flex-start; gap: 5mm; border-bottom: 1.4pt solid var(--ink); padding-bottom: 3mm; margin-bottom: 5mm; }
+.section-letter { font-family: var(--serif); font-size: 26pt; font-weight: 300; line-height: 1.15; color: var(--accent); min-width: 12mm; }
+.section-head h2 { font-family: var(--serif); font-size: 17pt; font-weight: 600; margin: 0; }
+.section-note { font-size: 8.6pt; color: var(--muted); margin-top: 1.2mm; max-width: 120mm; }
+.section-marks { margin-left: auto; font-family: var(--sans); font-size: 7.6pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-top: 2mm; }
+
+.q { break-inside: avoid; margin-bottom: 6mm; }
+.q-body { display: grid; grid-template-columns: 12mm 1fr 10mm; gap: 4mm; }
+.q-num { font-family: var(--sans); font-size: 8.4pt; font-weight: 650; color: var(--accent); padding-top: 0.6mm; }
+.q-text p { font-size: 9.8pt; line-height: 1.45; }
+.q-marks { text-align: right; font-family: var(--sans); font-size: 8pt; color: var(--muted); padding-top: 0.6mm; }
+.q-marks span { display: inline-block; border: 0.5pt solid var(--rule); border-radius: 1.2mm; padding: 0.8mm 1.8mm; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 6mm; margin-top: 2.6mm; }
+.options li { font-size: 9.2pt; padding-left: 6mm; position: relative; }
+.options .key { position: absolute; left: 0; font-family: var(--sans); font-size: 7.6pt; font-weight: 650; color: var(--accent); }
+.space { margin-top: 3mm; height: 26mm; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 7.2mm, #e3e6ec 7.2mm, #e3e6ec 7.4mm); }
+
+/* formula sheet */
+.formula-sheet { break-before: page; }
+.fgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; }
+.fcard { border-bottom: 0.4pt dotted var(--rule); padding: 2.2mm 0; }
+.flbl { display: block; font-family: var(--sans); font-size: 7.2pt; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.fexpr { display: block; font-family: var(--mono); font-size: 8.4pt; margin-top: 1mm; color: var(--ink); }
+
+/* solutions */
+.solutions { break-before: page; }
+.solist { counter-reset: none; }
+.s { break-inside: avoid; border-top: 0.5pt solid var(--rule); padding: 3.2mm 0 3.6mm; }
+.s-head { display: flex; gap: 5mm; align-items: baseline; font-family: var(--sans); font-size: 7.4pt; color: var(--muted); }
+.s-num { font-weight: 650; color: var(--accent); font-size: 8.4pt; min-width: 10mm; }
+.s-marks { letter-spacing: 0.08em; text-transform: uppercase; }
+.s-topic { margin-left: auto; font-style: italic; }
+.s-answer { font-size: 9.2pt; line-height: 1.45; margin-top: 1.8mm; }
+.s-work { font-size: 8.6pt; line-height: 1.45; color: #2c313a; margin-top: 1.4mm; }
