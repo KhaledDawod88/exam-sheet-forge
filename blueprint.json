@@ -1,0 +1,37 @@
+{
+  "course": {
+    "code": "STAT 101",
+    "title": "Introduction to Statistics",
+    "paper": "Midterm examination",
+    "term": "Sample paper",
+    "duration_minutes": 90,
+    "total_marks": 60,
+    "instructions": [
+      "Answer all questions. The paper has three sections; the marks for each question are shown in the margin.",
+      "Show your working. A correct answer with no working earns partial credit only.",
+      "A formula sheet is provided on the last page of the question paper. Calculators are permitted.",
+      "Give probabilities to four decimal places and interval bounds to one decimal place."
+    ],
+    "source": {
+      "name": "OpenStax, Introductory Statistics 2e",
+      "url": "https://openstax.org/details/books/introductory-statistics-2e",
+      "license": "CC BY 4.0"
+    }
+  },
+  "blueprint": [
+    { "section": "A", "title": "Multiple choice", "instructions": "Choose the single best answer. One mark each.", "count": 6, "marks_each": 1, "difficulty": "recall" },
+    { "section": "B", "title": "Short answer", "instructions": "Two or three sentences, or one short calculation, per question.", "count": 5, "marks_each": 4, "difficulty": "apply" },
+    { "section": "C", "title": "Extended answer", "instructions": "Full working, with a sentence interpreting every result in the context of the question.", "count": 3, "marks_each": 9, "difficulty": "analyse" }
+  ],
+  "seed": 20261127,
+  "formula_sheet": [
+    { "label": "Mean and standard deviation", "expr": "x̄ = Σx/n    s = √(Σ(x − x̄)² / (n − 1))" },
+    { "label": "z-score", "expr": "z = (x − μ) / σ" },
+    { "label": "Standard error", "expr": "SE(x̄) = s/√n    SE(p̂) = √(p̂(1 − p̂)/n)" },
+    { "label": "Confidence interval, mean", "expr": "x̄ ± t* · s/√n    (df = n − 1)" },
+    { "label": "Confidence interval, proportion", "expr": "p̂ ± z* · √(p̂(1 − p̂)/n)" },
+    { "label": "One-sample t test", "expr": "t = (x̄ − μ₀) / (s/√n)" },
+    { "label": "Two-proportion z test", "expr": "z = (p̂₁ − p̂₂) / √(p̂(1 − p̂)(1/n₁ + 1/n₂))" },
+    { "label": "Critical values", "expr": "z* = 1.645 (90%), 1.960 (95%), 2.576 (99%)" }
+  ]
+}
